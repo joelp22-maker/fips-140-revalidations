@@ -1,32 +1,32 @@
 # How often a FIPS 140 certificate is revalidated, and for how long
 
-Of the 5,604 FIPS 140 module certificates in this file, 2,366 carry more than one
-validation date — they were revalidated at least once after the first award — and 3,238
-carry exactly one. For those with more than one, the median span from the first
-validation to the latest is **674 days** and the longest is 6,803 (certificate 1, Entrust,
-Inc.). One certificate, 2796 (Seagate Technology, LLC), carries 28 revalidations.
+Of the 5,619 FIPS 140 module certificates in this file, 2,366 carry more than one
+validation date — they were revalidated at least once after the first award — and 3,253
+carry exactly one. For those with more than one, the median span from the first validation
+to the latest is **674 days** and the longest is 6,803 (certificate 1, Entrust, Inc.). One
+certificate, 2796 (Seagate Technology, LLC), carries 28 revalidations.
 
 Every certificate still marked active is a FIPS 140-3 one:
 
 | Standard | Certificates | Ever revalidated | Still active | Median span | Longest span | Most revalidations on one |
 |---|---|---|---|---|---|---|
 | FIPS 140-2 | 4420 | 2153 | 0 | 577 | 6703 | 28 |
-| FIPS 140-3 | 876 | 2 | 778 | 146 | 155 | 1 |
+| FIPS 140-3 | 891 | 2 | 790 | 146 | 155 | 1 |
 | FIPS 140-1 | 308 | 211 | 0 | 1470 | 6803 | 9 |
 
-Across all three, 778 certificates are recorded Active, 4,801 Historical and 25 Revoked,
-by 1,203 named vendors (113 rows carry no vendor name on the page they were read from).
+Across all three, 790 certificates are recorded Active, 4,804 Historical and 25 Revoked,
+by 1,205 named vendors (113 rows carry no vendor name on the page they were read from).
 
 ## The files
 
 | File | Rows | What a row is |
 |---|---|---|
-| [`certificate-revalidations.csv`](certificate-revalidations.csv) | 5,604 | one certificate: vendor, module, standard, status, module type, first and latest validation date, revalidations after the first, the days between first and latest, our record, the NIST page and the line quoted from it |
+| [`certificate-revalidations.csv`](certificate-revalidations.csv) | 5,619 | one certificate: vendor, module, standard, status, module type, first and latest validation date, revalidations after the first, the days between first and latest, our record, the NIST page and the line quoted from it |
 | [`by-standard.csv`](by-standard.csv) | 3 | one standard: certificates, how many were ever revalidated, how many are still active, the median and longest span, and the most revalidations on a single certificate |
 
 ```
 certificate_number,vendor_name,module_name,standard,status,module_type,first_validation,last_validation,revalidations_ours,days_first_to_last_ours,...
-1,"Entrust, Inc.",...,FIPS 140-1,Historical,Hardware,1995-10-12,2014-05-28,2,6803,...
+1,"Entrust, Inc.",...,FIPS 140-1,Historical,Software,1995-10-12,2014-05-28,2,6803,...
 ```
 
 ## What is quoted and what is arithmetic of ours

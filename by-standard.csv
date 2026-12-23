@@ -1,4 +1,4 @@
 standard,certificates,ever_revalidated,still_active,median_days_first_to_last_ours,longest_days_first_to_last_ours,most_revalidations_on_one_certificate_ours,last_read
-FIPS 140-2,4420,2153,0,577,6703,28,2026-12-05
-FIPS 140-3,876,2,778,146,155,1,2026-12-05
-FIPS 140-1,308,211,0,1470,6803,9,2026-12-05
+FIPS 140-2,4420,2153,0,577,6703,28,2026-12-19
+FIPS 140-3,891,2,790,146,155,1,2026-12-19
+FIPS 140-1,308,211,0,1470,6803,9,2026-12-19
